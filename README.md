@@ -66,6 +66,7 @@ Hosting: Cloudflare Pages + Pages Functions + D1, all on free tiers.
 | `protocols.json` | Draft response protocols (flood, earthquake, wildfire, flash flood) as open data |
 | `functions/api/join.js` | Validates sign-ups against allow-lists, records consent, stores them |
 | `functions/api/me.js` | View or delete a record with its private token |
+| `functions/_email.js` | Confirmation email with the private link, via Resend's REST API (optional; sign-ups work without it) |
 | `db/schema.sql` | Database schema: `volunteers`, `partners`, `events` |
 | `wrangler.toml` | Hosting bindings (production and preview databases) |
 | `_headers` | Security headers, including the Content Security Policy |
@@ -79,7 +80,7 @@ Hosting: Cloudflare Pages + Pages Functions + D1, all on free tiers.
 | --- | --- |
 | Public site and open protocols | Live at secondresponder.ai since December 2026 |
 | Volunteer and partner onboarding, see-or-delete-your-data | Live, tested end to end |
-| Confirmation email with private link | Built on the `email-resend` branch; goes live once the sending account is set up |
+| Confirmation email with private link | Built; goes live once the sending account is set up |
 | Response protocols | v0.1 draft (flood, earthquake, wildfire, flash flood), open for review by partners and emergency managers |
 | Matching, needs board, coordinator view | Designed, not yet built |
 

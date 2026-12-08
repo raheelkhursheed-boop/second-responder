@@ -60,13 +60,16 @@ Hosting: Cloudflare Pages + Pages Functions + D1, all on free tiers.
 | Path | What it does |
 | --- | --- |
 | `index.html` | Public site: how it works, protocols, founder's note, principles |
-| `join.html`, `assets/join.js` | Onboarding for volunteers and partner organisations |
+| `join.html` | Chooser between the volunteer and partner pages (old `/join?for=` links redirect) |
+| `volunteer.html`, `partner.html`, `assets/join.js`, `assets/onboard.css` | Onboarding: what each role involves, what happens next, the sign-up form and a FAQ. India first |
 | `thanks.html`, `me.html`, `assets/me.js` | Shows the private link once; lets anyone see or delete their own record |
 | `privacy.html` | Privacy notice |
 | `protocols.json` | Draft response protocols (flood, earthquake, wildfire, flash flood) as open data |
 | `functions/api/join.js` | Validates sign-ups against allow-lists, records consent, stores them |
+| `functions/_options.js` | The allow-lists: Indian states, languages, skills, resource types and so on. `node tools/check-forms.mjs` checks the forms match |
 | `functions/api/me.js` | View or delete a record with its private token |
 | `db/schema.sql` | Database schema: `volunteers`, `partners`, `events` |
+| `db/migrations/` | Changes to apply to databases created before a schema change |
 | `wrangler.toml` | Hosting bindings (production and preview databases) |
 | `_headers` | Security headers, including the Content Security Policy |
 | `fonts/` | Self-hosted Public Sans and IBM Plex Mono (SIL OFL) |
